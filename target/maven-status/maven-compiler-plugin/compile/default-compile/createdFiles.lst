@@ -1,0 +1,6 @@
+com\internspark\task2\entity\Employee.class
+com\internspark\task2\repository\DepartmentRepository.class
+com\internspark\task2\repository\EmployeeRepository.class
+com\internspark\task2\controller\DataController.class
+com\internspark\task2\Task2Application.class
+com\internspark\task2\entity\Department.class
